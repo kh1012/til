@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261201_naver_api_hub_tos_blocks_ai_summarization.md](https://github.com/kh1012/til/blob/main/2026/12/261201_naver_api_hub_tos_blocks_ai_summarization.md)
 - [261128_css_swatch_filter_regex_to_tokenizer_skip_reason.md](https://github.com/kh1012/til/blob/main/2026/11/261128_css_swatch_filter_regex_to_tokenizer_skip_reason.md)
 - [261127_print_guard_fail_open_worker_fail_closed_frame.md](https://github.com/kh1012/til/blob/main/2026/11/261127_print_guard_fail_open_worker_fail_closed_frame.md)
 - [261126_agent_cursor_reload_flicker_scroll_doc_discrimination.md](https://github.com/kh1012/til/blob/main/2026/11/261126_agent_cursor_reload_flicker_scroll_doc_discrimination.md)
