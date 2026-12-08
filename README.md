@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261207_page_observer_mutation_filtering.md](https://github.com/kh1012/til/blob/main/2026/12/261207_page_observer_mutation_filtering.md)
 - [261206_calcdoc_refresh_follows_run_id_not_content_hash.md](https://github.com/kh1012/til/blob/main/2026/12/261206_calcdoc_refresh_follows_run_id_not_content_hash.md)
 - [261205_svg_segment_gradient_gap_at_bent_path_corners.md](https://github.com/kh1012/til/blob/main/2026/12/261205_svg_segment_gradient_gap_at_bent_path_corners.md)
 - [261204_cli_resume_cost_field_is_cumulative_not_delta.md](https://github.com/kh1012/til/blob/main/2026/12/261204_cli_resume_cost_field_is_cumulative_not_delta.md)
