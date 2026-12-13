@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261212_header_new_memo_button_uses_viewed_folder_not_cursor.md](https://github.com/kh1012/til/blob/main/2026/12/261212_header_new_memo_button_uses_viewed_folder_not_cursor.md)
 - [261211_windows_eperm_fast_cleanup_reuses_lab_first_pattern.md](https://github.com/kh1012/til/blob/main/2026/12/261211_windows_eperm_fast_cleanup_reuses_lab_first_pattern.md)
 - [261210_remote_publish_banner_title_badge_survived_text_only_fix.md](https://github.com/kh1012/til/blob/main/2026/12/261210_remote_publish_banner_title_badge_survived_text_only_fix.md)
 - [261207_page_observer_mutation_filtering.md](https://github.com/kh1012/til/blob/main/2026/12/261207_page_observer_mutation_filtering.md)
