@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261214_revived_plugin_upload_idempotency_key_expired_signed_url.md](https://github.com/kh1012/til/blob/main/2026/12/261214_revived_plugin_upload_idempotency_key_expired_signed_url.md)
 - [261213_test_harness_action_log_request_miscounted_as_real_bug_signal.md](https://github.com/kh1012/til/blob/main/2026/12/261213_test_harness_action_log_request_miscounted_as_real_bug_signal.md)
 - [261212_header_new_memo_button_uses_viewed_folder_not_cursor.md](https://github.com/kh1012/til/blob/main/2026/12/261212_header_new_memo_button_uses_viewed_folder_not_cursor.md)
 - [261211_windows_eperm_fast_cleanup_reuses_lab_first_pattern.md](https://github.com/kh1012/til/blob/main/2026/12/261211_windows_eperm_fast_cleanup_reuses_lab_first_pattern.md)
