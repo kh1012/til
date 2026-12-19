@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261218_single_port_flag_encodes_dev_vs_branch_app_by_value.md](https://github.com/kh1012/til/blob/main/2026/12/261218_single_port_flag_encodes_dev_vs_branch_app_by_value.md)
 - [261217_pnpm_script_prefix_rename_broke_version_bump_regex_matching.md](https://github.com/kh1012/til/blob/main/2026/12/261217_pnpm_script_prefix_rename_broke_version_bump_regex_matching.md)
 - [261214_revived_plugin_upload_idempotency_key_expired_signed_url.md](https://github.com/kh1012/til/blob/main/2026/12/261214_revived_plugin_upload_idempotency_key_expired_signed_url.md)
 - [261213_test_harness_action_log_request_miscounted_as_real_bug_signal.md](https://github.com/kh1012/til/blob/main/2026/12/261213_test_harness_action_log_request_miscounted_as_real_bug_signal.md)
