@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261223_pr_promote_requires_exact_match_dv_deploy_record.md](https://github.com/kh1012/til/blob/main/2026/12/261223_pr_promote_requires_exact_match_dv_deploy_record.md)
 - [261222_mcp_oauth_drop_route_argument_injection.md](https://github.com/kh1012/til/blob/main/2026/12/261222_mcp_oauth_drop_route_argument_injection.md)
 - [261218_single_port_flag_encodes_dev_vs_branch_app_by_value.md](https://github.com/kh1012/til/blob/main/2026/12/261218_single_port_flag_encodes_dev_vs_branch_app_by_value.md)
 - [261217_pnpm_script_prefix_rename_broke_version_bump_regex_matching.md](https://github.com/kh1012/til/blob/main/2026/12/261217_pnpm_script_prefix_rename_broke_version_bump_regex_matching.md)
