@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261225_locked_key_delete_and_ps_crlf_found_same_review.md](https://github.com/kh1012/til/blob/main/2026/12/261225_locked_key_delete_and_ps_crlf_found_same_review.md)
 - [261224_playwright_spec_read_failure_hid_181_e2e_failures.md](https://github.com/kh1012/til/blob/main/2026/12/261224_playwright_spec_read_failure_hid_181_e2e_failures.md)
 - [261223_pr_promote_requires_exact_match_dv_deploy_record.md](https://github.com/kh1012/til/blob/main/2026/12/261223_pr_promote_requires_exact_match_dv_deploy_record.md)
 - [261222_mcp_oauth_drop_route_argument_injection.md](https://github.com/kh1012/til/blob/main/2026/12/261222_mcp_oauth_drop_route_argument_injection.md)
