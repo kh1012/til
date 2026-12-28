@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261227_self_test_set_hid_known_value_rule_gap.md](https://github.com/kh1012/til/blob/main/2026/12/261227_self_test_set_hid_known_value_rule_gap.md)
 - [261226_disk_clean_deleted_pnpm_offline_template_cache.md](https://github.com/kh1012/til/blob/main/2026/12/261226_disk_clean_deleted_pnpm_offline_template_cache.md)
 - [261225_locked_key_delete_and_ps_crlf_found_same_review.md](https://github.com/kh1012/til/blob/main/2026/12/261225_locked_key_delete_and_ps_crlf_found_same_review.md)
 - [261224_playwright_spec_read_failure_hid_181_e2e_failures.md](https://github.com/kh1012/til/blob/main/2026/12/261224_playwright_spec_read_failure_hid_181_e2e_failures.md)
