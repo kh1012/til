@@ -46,6 +46,7 @@
 
 ## 2026
 
+- [261231_chat_bubble_subpixel_height_caused_scroll_jitter.md](https://github.com/kh1012/til/blob/main/2026/12/261231_chat_bubble_subpixel_height_caused_scroll_jitter.md)
 - [261230_claude_mem_observer_image_base64_cache_token_leak.md](https://github.com/kh1012/til/blob/main/2026/12/261230_claude_mem_observer_image_base64_cache_token_leak.md)
 - [261229_blind_verification_answer_leak_despite_instruction.md](https://github.com/kh1012/til/blob/main/2026/12/261229_blind_verification_answer_leak_despite_instruction.md)
 - [261227_self_test_set_hid_known_value_rule_gap.md](https://github.com/kh1012/til/blob/main/2026/12/261227_self_test_set_hid_known_value_rule_gap.md)
